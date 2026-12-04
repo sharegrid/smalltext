@@ -38,7 +38,7 @@ Gem::Specification.new do |spec|
 
   spec.add_runtime_dependency 'rambling-trie'
   spec.add_runtime_dependency 'croupier'
-  spec.add_runtime_dependency 'numo-narray', '~> 0.9.1.3'
+  spec.add_runtime_dependency 'numo-narray', '>= 0.9.1.3'
   spec.add_runtime_dependency 'tokenizer'
   spec.add_runtime_dependency 'porter2stemmer'
 
